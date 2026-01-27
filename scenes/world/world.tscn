@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c6owda7hajejt"]
+
+[ext_resource type="Script" uid="uid://dhoayms0o0iem" path="res://scripts/world.gd" id="1_dphjl"]
+
+[node name="World" type="Node2D" unique_id=1057781214]
+script = ExtResource("1_dphjl")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1340854269]
+
+[node name="Entities" type="Node2D" parent="." unique_id=922754981]
